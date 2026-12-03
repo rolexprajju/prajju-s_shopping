@@ -1,0 +1,222 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef8fc;
+    color: #123047;
+}
+
+header {
+    background: #063b63;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #58e0ee;
+}
+
+.hero {
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    background:
+      linear-gradient(90deg,
+      rgba(0,35,65,.85),
+      rgba(0,90,130,.45)),
+      url("https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?w=1600")
+      center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #00c9df;
+    color: #003047;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 35px 5%;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #c5dce8;
+}
+
+.stat-card h2 {
+    color: #008cb8;
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.report-section,
+.reports-section {
+    background: white;
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #cbdde5;
+}
+
+.report-section h2,
+.reports-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #006b91;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #b8d1dc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+button {
+    background: #007da5;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005776;
+}
+
+.report-card {
+    background: #eef8fc;
+    border-left: 5px solid #009cbd;
+    margin: 15px 0;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.report-card h3 {
+    color: #006b91;
+    margin-bottom: 10px;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #ffe6ad;
+    color: #785000;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.report-photo {
+    display: block;
+    max-width: 100%;
+    max-height: 200px;
+    margin-top: 12px;
+    border-radius: 8px;
+}
+
+footer {
+    background: #063b63;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .report-section,
+    .reports-section {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+}

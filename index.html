@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaterGuard - Leakage Reporting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">💧 WaterGuard</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#report">Report Leakage</a>
+        <a href="#reports">My Reports</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Save Water, Save Life!</h1>
+        <p>Report water leakage in your area.
+           Help us protect every drop of water.</p>
+        <a href="#report" class="hero-btn">Report a Leak</a>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stat-card">
+        <h2 id="total">0</h2>
+        <p>Total Reports</p>
+    </div>
+    <div class="stat-card">
+        <h2 id="pending">0</h2>
+        <p>Pending Reports</p>
+    </div>
+    <div class="stat-card">
+        <h2 id="resolved">0</h2>
+        <p>Resolved Reports</p>
+    </div>
+</section>
+
+<section class="report-section" id="report">
+    <h2>🚰 Report Water Leakage</h2>
+
+    <form id="leakForm">
+
+        <label>Your Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <label>Location</label>
+        <input type="text" id="location"
+               placeholder="Enter leakage location" required>
+
+        <label>Leakage Type</label>
+        <select id="type" required>
+            <option value="">Select leakage type</option>
+            <option>Road Pipe Leakage</option>
+            <option>Public Tap Leakage</option>
+            <option>Building Leakage</option>
+            <option>Water Tank Overflow</option>
+            <option>Other</option>
+        </select>
+
+        <label>Description</label>
+        <textarea id="description"
+                  placeholder="Describe the problem..."
+                  required></textarea>
+
+        <label>Upload Leakage Photo</label>
+        <input type="file" id="photo"
+               accept="image/*">
+
+        <button type="submit">Submit Report</button>
+    </form>
+</section>
+
+<section class="reports-section" id="reports">
+    <h2>📋 Report History</h2>
+    <div id="reportList">
+        <p>No reports submitted yet.</p>
+    </div>
+</section>
+
+<footer>
+    <h3>💧 WaterGuard</h3>
+    <p>Every Drop Counts. Save Water for Tomorrow.</p>
+    <p>© 2026 WaterGuard Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
